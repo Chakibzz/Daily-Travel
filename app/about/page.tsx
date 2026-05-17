@@ -7,7 +7,7 @@ export default function AboutPage() {
         <Image src="/heroes/details-hero-generated.png" alt="A propos" fill sizes="100vw" quality={100} unoptimized className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#001e40]/70 to-[#001e40]/25" />
         <div className="container-max relative mx-auto px-4 pt-24 md:px-10">
-          <h1 className="max-w-2xl text-[56px] font-bold leading-[58px] text-white">A propos de DreamLand Travel</h1>
+          <h1 className="max-w-2xl text-[56px] font-bold leading-[58px] text-white">A propos de Daily Travel</h1>
           <p className="mt-2 max-w-2xl text-[14px] text-white/90">Une agence specialisee dans les voyages premium, les circuits sur mesure et l&apos;accompagnement visa.</p>
         </div>
       </section>

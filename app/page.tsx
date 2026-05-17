@@ -11,7 +11,7 @@ const cards = [
 ];
 
 const testimonials = [
-  ["DreamLand Travel a depasse toutes nos attentes. Notre expedition dans le Sahara etait parfaitement organisee.", "Mohamed F.", "VOYAGEUR PASSIONNE"],
+  ["Daily Travel a depasse toutes nos attentes. Notre expedition dans le Sahara etait parfaitement organisee.", "Mohamed F.", "VOYAGEUR PASSIONNE"],
   ["L'itineraire sur mesure a Alger nous a permis de decouvrir des lieux que les touristes ratent souvent.", "Yasmine B.", "EXPLORATRICE CULTURELLE"],
   ["Une attention aux details remarquable. Chaque transfert et chaque hotel etaient irreprochables.", "Sofiane K.", "VOYAGEUR PREMIUM"],
 ] as const;
@@ -118,7 +118,7 @@ export default function HomePage() {
               Email
             </a>
             <a
-              href="https://wa.me/213557010838?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20offres%20de%20voyage."
+              href="https://wa.me/213798123330?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20offres%20de%20voyage."
               target="_blank"
               rel="noreferrer"
               className="rounded-lg bg-[#005baf] px-5 py-3 text-[13px] font-bold text-white"

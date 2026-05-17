@@ -20,7 +20,7 @@ export function Navbar() {
     <header className="fixed top-0 z-[80] w-full border-b border-[#dfe4ef] bg-[#f9f9ff]/95 backdrop-blur">
       <nav className="container-max mx-auto flex h-14 items-center justify-between px-4 md:h-12 md:px-10">
         <Link href="/" className="text-[20px] font-bold leading-none text-[#005baf] md:text-[24px]">
-          DreamLand Travel
+          Daily Travel
         </Link>
 
         <div className="hidden items-center gap-6 md:flex">

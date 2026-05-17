@@ -1,6 +1,6 @@
 ﻿import Link from "next/link";
 
-const WHATSAPP_NUMBER = "213557010838";
+const WHATSAPP_NUMBER = "213798123330";
 const WHATSAPP_MESSAGE =
   "Bonjour, je souhaite obtenir des informations concernant vos offres de voyage.";
 

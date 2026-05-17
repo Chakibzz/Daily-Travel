@@ -8,9 +8,9 @@ const quickLinks = [
 ];
 
 const socialLinks = [
-  { href: "https://www.facebook.com/people/Dreamland-Travel/61587513642728/#", label: "Facebook" },
-  { href: "https://www.instagram.com/dreamlandtravel.dz/", label: "Instagram" },
-  { href: "https://wa.me/213557010838", label: "WhatsApp" },
+  { href: "https://www.facebook.com/daily.traveldz/", label: "Facebook" },
+  { href: "https://www.instagram.com/daily_travel.dz/", label: "Instagram" },
+  { href: "https://wa.me/213798123330", label: "WhatsApp" },
 ];
 
 const legalLinks = [
@@ -23,7 +23,7 @@ export function Footer() {
     <footer className="bg-[#005baf] text-white">
       <div className="container-max mx-auto grid grid-cols-1 gap-6 px-5 py-20 md:grid-cols-4 md:px-16">
         <div>
-          <div className="mb-4 text-4xl font-bold">DreamLand Travel</div>
+          <div className="mb-4 text-4xl font-bold">Daily Travel</div>
           <p className="text-base text-white/80">Experiences de voyage premium en Mediterranee et au coeur du Sahara.</p>
         </div>
 
@@ -61,7 +61,7 @@ export function Footer() {
         </div>
       </div>
       <div className="container-max mx-auto border-t border-white/10 px-5 py-6 text-center text-sm text-white/60 md:px-16">
-        © 2024 DreamLand Travel. Boufarik, Algerie. Tous droits reserves.
+        © 2024 Daily Travel. Boufarik, Algerie. Tous droits reserves.
       </div>
     </footer>
   );

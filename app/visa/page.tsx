@@ -38,7 +38,7 @@ export default function VisaPage() {
 
       <section className="container-max mx-auto px-4 py-10 md:px-10">
         <article className="mb-6 rounded-xl bg-white p-5 shadow-sm">
-          <h2 className="text-[28px] font-semibold text-[#005baf]">Voyagez sans stress avec DreamLand Travel</h2>
+          <h2 className="text-[28px] font-semibold text-[#005baf]">Voyagez sans stress avec Daily Travel</h2>
           <p className="mt-3 text-[14px] text-[#404754]">Obtenez votre E-Visa facilement vers plusieurs destinations.</p>
           <p className="mt-2 text-[14px] text-[#404754]">Egypte, Turquie, Cuba, Jordanie, Azerbaidjan, Oman, Thailande, Cambodge, Qatar, Tanzanie, Bahrein, Vietnam, Indonesie.</p>
           <div className="mt-3 text-[14px] text-[#404754]">

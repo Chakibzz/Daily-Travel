@@ -24,7 +24,7 @@ const getInitialValues = (): FormValues => {
     name: "",
     email: "",
     phone: "",
-    subject: subjectFromQuery || "Nouvelle demande de contact depuis le site DreamLand Travel",
+    subject: subjectFromQuery || "Nouvelle demande de contact depuis le site Daily Travel",
     message: "",
   };
 };
@@ -111,7 +111,7 @@ export default function ContactPage() {
 
           // Extra variables kept for flexibility
           to_email: recipientEmail,
-          to_name: "DreamLand Travel",
+          to_name: "Daily Travel",
           from_name: values.name,
           from_email: values.email,
           reply_to: values.email,
@@ -235,18 +235,25 @@ export default function ContactPage() {
           <h2 className="text-[38px] font-semibold text-[#005baf]">Retrouvez-nous</h2>
           <div className="rounded-2xl border border-[#dbe2f1] bg-white p-5 shadow-[0_18px_35px_-24px_rgba(0,70,137,0.35)]">
             <p className="text-[14px] font-bold text-[#005baf]">Adresse</p>
-            <p className="mt-1 text-[14px] text-[#404754]">Rue Boukhtachi Djilali, Boufarik 09001, Algerie</p>
+            <p className="mt-1 text-[14px] text-[#404754]">Rue Sabet Khalile, Boufarik, Blida, Algerie</p>
+            <p className="mt-2 text-[12px] text-[#717785]">Repere Google Maps: HWH4+4QV, Rue Sabet Khalile, Boufarik</p>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-2">
-            <a href="tel:0557010838" className="rounded-2xl border border-[#dbe2f1] bg-white p-5 shadow-[0_18px_35px_-24px_rgba(0,70,137,0.35)] transition hover:border-[#3f5f8f]">
-              <p className="text-[11px] font-bold uppercase tracking-widest text-[#717785]">Ligne 1</p>
-              <p className="mt-2 text-[30px] font-semibold leading-none text-[#005baf]">0557 01 08 38</p>
+          <div className="grid gap-3 sm:grid-cols-1">
+            <a href="tel:+213798123330" className="rounded-2xl border border-[#dbe2f1] bg-white p-5 shadow-[0_18px_35px_-24px_rgba(0,70,137,0.35)] transition hover:border-[#3f5f8f]">
+              <p className="text-[11px] font-bold uppercase tracking-widest text-[#717785]">Telephone</p>
+              <p className="mt-2 text-[30px] font-semibold leading-none text-[#005baf]">+213 798 12 33 30</p>
             </a>
-            <a href="tel:0784008523" className="rounded-2xl border border-[#dbe2f1] bg-white p-5 shadow-[0_18px_35px_-24px_rgba(0,70,137,0.35)] transition hover:border-[#3f5f8f]">
-              <p className="text-[11px] font-bold uppercase tracking-widest text-[#717785]">Ligne 2</p>
-              <p className="mt-2 text-[30px] font-semibold leading-none text-[#005baf]">0784 00 85 23</p>
-            </a>
+          </div>
+
+          <div className="overflow-hidden rounded-2xl border border-[#dbe2f1] bg-white shadow-[0_18px_35px_-24px_rgba(0,70,137,0.35)]">
+            <iframe
+              title="Google Maps Daily Travel"
+              src="https://www.google.com/maps?q=HWH4%2B4QV%2C%20Rue%20Sabet%20Khalile%2C%20Boufarik&output=embed"
+              className="h-[240px] w-full"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </div>
 
           <div className="rounded-2xl border border-[#dbe2f1] bg-gradient-to-br from-[#005baf] to-[#3f5f8f] p-5 text-white shadow-[0_20px_36px_-24px_rgba(0,70,137,0.6)]">
@@ -254,7 +261,7 @@ export default function ContactPage() {
             <p className="mt-2 text-[16px]">Lun - Sam : 09:00 - 19:00</p>
             <p className="text-[14px] text-white/85">Reponse rapide sur WhatsApp et email.</p>
             <div className="mt-4 flex flex-wrap gap-2">
-              <a href="https://wa.me/213557010838" target="_blank" rel="noreferrer" className="rounded-md bg-white px-3 py-1.5 text-[12px] font-bold text-[#005baf]">WhatsApp</a>
+              <a href="https://wa.me/213798123330" target="_blank" rel="noreferrer" className="rounded-md bg-white px-3 py-1.5 text-[12px] font-bold text-[#005baf]">WhatsApp</a>
               <a href="mailto:ayari897@gmail.com" className="rounded-md border border-white/40 px-3 py-1.5 text-[12px] font-bold text-white">Email</a>
             </div>
           </div>

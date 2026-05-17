@@ -10,8 +10,8 @@ const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat
 const beVietnam = Be_Vietnam_Pro({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-be-vietnam" });
 
 export const metadata: Metadata = {
-  title: "DreamLand Travel",
-  description: "DreamLand Travel",
+  title: "Daily Travel",
+  description: "Daily Travel",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
